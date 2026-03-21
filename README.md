@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-seo-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-seo-tools)
+
 # mcp-seo-tools
 
 An MCP (Model Context Protocol) server that gives AI agents a suite of SEO analysis tools. Analyze any public webpage for meta tags, heading structure, broken links, keyword density, page speed, and sitemap health — all without external API keys.
